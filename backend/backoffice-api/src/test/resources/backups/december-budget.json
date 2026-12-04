@@ -1,0 +1,210 @@
+{
+  "app": "Moto Money",
+  "version": 2,
+  "exportedAt": "2026-12-08",
+  "data": {
+    "version": 2,
+    "schemaVersion": 4,
+    "rate": 4000,
+    "paydays": [
+      5,
+      19
+    ],
+    "salary": 20000,
+    "categories": [
+      {
+        "name": "Food",
+        "hidden": false
+      },
+      {
+        "name": "Coffee/Drinks",
+        "hidden": false
+      },
+      {
+        "name": "Transport/Fuel",
+        "hidden": false
+      },
+      {
+        "name": "Phone card/Internet",
+        "hidden": false
+      },
+      {
+        "name": "Shopping",
+        "hidden": false
+      },
+      {
+        "name": "Health",
+        "hidden": false
+      },
+      {
+        "name": "Family",
+        "hidden": false
+      },
+      {
+        "name": "Fun",
+        "hidden": false
+      },
+      {
+        "name": "Other",
+        "hidden": false
+      }
+    ],
+    "incomeCategories": [
+      {
+        "name": "Salary",
+        "hidden": false
+      },
+      {
+        "name": "OT",
+        "hidden": false
+      },
+      {
+        "name": "Bonus",
+        "hidden": false
+      },
+      {
+        "name": "Gift / family",
+        "hidden": false
+      },
+      {
+        "name": "Other",
+        "hidden": false
+      }
+    ],
+    "favourites": [
+      {
+        "id": "coffee",
+        "category": "Coffee/Drinks",
+        "name": "Coffee",
+        "amount": 6000,
+        "currency": "KHR"
+      }
+    ],
+    "startingMoney": [],
+    "goals": [
+      {
+        "id": "moto",
+        "name": "Moto",
+        "price": 180000,
+        "started": "2026-12-05",
+        "initialSaved": 0,
+        "status": "active"
+      }
+    ],
+    "goalEntries": [
+      {
+        "id": "saving",
+        "goalId": "moto",
+        "date": "2026-12-05",
+        "amount": 4000,
+        "source": "spending",
+        "note": ""
+      }
+    ],
+    "loans": [],
+    "incomes": [
+      {
+        "id": "salary",
+        "date": "2026-12-05",
+        "category": "Salary",
+        "amount": 20000,
+        "currency": "USD",
+        "usd": 20000,
+        "rate": 4000,
+        "note": ""
+      }
+    ],
+    "expenses": [
+      {
+        "id": "e0",
+        "date": "2026-12-05",
+        "category": "Family",
+        "currency": "USD",
+        "amount": 5000,
+        "usd": 5000,
+        "rate": 4000,
+        "note": ""
+      },
+      {
+        "id": "e1",
+        "date": "2026-12-05",
+        "category": "Phone card/Internet",
+        "currency": "USD",
+        "amount": 500,
+        "usd": 500,
+        "rate": 4000,
+        "note": ""
+      },
+      {
+        "id": "e2",
+        "date": "2026-12-05",
+        "category": "Coffee/Drinks",
+        "currency": "KHR",
+        "amount": 6000,
+        "usd": 150,
+        "rate": 4000,
+        "note": ""
+      },
+      {
+        "id": "e3",
+        "date": "2026-12-05",
+        "category": "Food",
+        "currency": "KHR",
+        "amount": 12000,
+        "usd": 300,
+        "rate": 4000,
+        "note": ""
+      },
+      {
+        "id": "e4",
+        "date": "2026-12-05",
+        "category": "Transport/Fuel",
+        "currency": "USD",
+        "amount": 300,
+        "usd": 300,
+        "rate": 4000,
+        "note": ""
+      },
+      {
+        "id": "e5",
+        "date": "2026-12-06",
+        "category": "Coffee/Drinks",
+        "currency": "KHR",
+        "amount": 6000,
+        "usd": 150,
+        "rate": 4000,
+        "note": ""
+      },
+      {
+        "id": "e6",
+        "date": "2026-12-06",
+        "category": "Food",
+        "currency": "KHR",
+        "amount": 20000,
+        "usd": 500,
+        "rate": 4000,
+        "note": ""
+      },
+      {
+        "id": "e7",
+        "date": "2026-12-07",
+        "category": "Coffee/Drinks",
+        "currency": "KHR",
+        "amount": 6000,
+        "usd": 150,
+        "rate": 4000,
+        "note": ""
+      },
+      {
+        "id": "e8",
+        "date": "2026-12-07",
+        "category": "Shopping",
+        "currency": "USD",
+        "amount": 450,
+        "usd": 450,
+        "rate": 4000,
+        "note": ""
+      }
+    ]
+  }
+}

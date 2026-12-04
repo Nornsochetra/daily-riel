@@ -23,6 +23,14 @@ The tracker uses the date in Cambodia (`Asia/Phnom_Penh`) to determine today and
 
 The prototype saves real entries in your browser’s local storage. To move records to another browser or device, choose **More → Backup → Export backup** and keep the downloaded JSON file. In the destination browser, choose **Import a backup** during setup or **More → Backup → Import backup**. Review the preview before confirming replacement of the destination’s records.
 
-## Project plan
+## Web app
+
+The dashboard shows **Left today**, monthly totals, the current pay period, and a daily limit and spending chart. Use **Set starting money** to enter cash you already have when joining mid-period. Income and expense forms preview the effect on today’s allowance before saving.
+
+To move prototype records into the web app, choose **Dashboard → Import backup**. The preview shows the account and file counts and totals. **Replace account data** applies the import to the signed-in account. Starting money and spending-related goal and loan transactions feed the daily budget. **Download original file** retrieves the latest confirmed source.
+
+The Next.js web app lives in [frontend/](frontend/). From that directory, run `npm ci` and `npm run dev`, then open http://localhost:3000. Sign in, set your exchange rate on the dashboard, and open **Income** or **Expenses** to record money in USD or KHR. On **Expenses**, tap **Coffee** to record 6,000 ៛ or choose **Manage favourites** to change your shortcuts. The Spring Boot API stores entries in PostgreSQL and calculates monthly and category totals. See the [frontend setup guide](frontend/CLAUDE.md) for environment variables and production builds.
+
+The Spring Boot backend lives in [backend/](backend/). Its [setup and operations guide](backend/CLAUDE.md) covers the Java 21 build, PostgreSQL setup, RSA keys, and authentication endpoints.
 
 The budgeting formulas are in §§2–5, and the demo acceptance checks are in §12.7 of the [money tracker plan](docs/money-tracker/money-tracker-plan.md).

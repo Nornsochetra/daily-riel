@@ -1,0 +1,11 @@
+spring:
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/daily_riel_dev}
+    username: ${DATABASE_USERNAME:daily_riel}
+  jpa:
+    show-sql: true
+rsa:
+  public-key: ${RSA_PUBLIC_KEY:file:./certs/public-key.pem}
+  private-key: ${RSA_PRIVATE_KEY:file:./certs/private-key.pem}
+cors:
+  allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:3000}

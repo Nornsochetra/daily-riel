@@ -1,0 +1,19 @@
+{
+  "app": "Moto Money", "version": 2, "exportedAt": "2025-12-08",
+  "data": {
+    "version": 2, "schemaVersion": 4, "rate": 5000, "rateChanged": "2025-12-08",
+    "paydays": [5,19], "salary": 21050,
+    "incomeCategories": [{"name":"Salary","hidden":false},{"name":"Freelance","hidden":true}],
+    "categories": [{"name":"Coffee/Drinks","hidden":false},{"name":"Food","hidden":false}],
+    "favourites": [{"id":"coffee","name":"Coffee","category":"Coffee/Drinks","amount":6000,"currency":"KHR"},{"id":"meal","name":"Lunch","category":"Food","amount":325,"currency":"USD"}],
+    "incomes": [{"id":"salary","date":"2025-12-05","type":"Salary","amount":20000,"currency":"USD","rate":4000,"usd":20000,"note":""},
+               {"id":"project","date":"2025-12-06","type":"Freelance","amount":400000,"currency":"KHR","rate":4000,"usd":10000,"note":"Project"}],
+    "expenses": [{"id":"coffee-1","date":"2025-12-06","category":"Coffee/Drinks","amount":6000,"currency":"KHR","rate":4000,"usd":150,"note":"Coffee"}],
+    "goals":[{"id":"moto","name":"Moto","price":180000,"target":"","started":"2025-12-05","initialSaved":0,"status":"active"}],
+    "goalEntries":[{"id":"saving","goalId":"moto","date":"2025-12-05","amount":4000,"source":"spending","note":""}],
+    "startingMoney":[{"id":"opening","date":"2025-12-01","amount":3000,"note":"Starting money"}],
+    "loans":[{"id":"loan","kind":"lent","person":"Example","currency":"USD","amount":1000,"rate":4000,"usd":1000,"date":"2025-12-06","due":"","note":"",
+              "paybacks":[{"id":"repayment","date":"2025-12-07","amount":500,"usd":500,"rate":4000,"note":""}]}],
+    "lastExport":null
+  }
+}
